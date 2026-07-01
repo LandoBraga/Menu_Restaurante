@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="O Nosso Menu"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"
+            android:textColor="#D35400"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/img_francesinha"
+                android:scaleType="centerCrop"/>
+
+            <CheckBox
+                android:id="@+id/check_francesinha"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Francesinha - 12.00€"
+                android:textSize="16sp"
+                android:layout_marginStart="12dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/img_hamburguer"
+                android:scaleType="centerCrop"/>
+
+            <CheckBox
+                android:id="@+id/check_hamburguer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hambúrguer - 9.50€"
+                android:textSize="16sp"
+                android:layout_marginStart="12dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/img_batatas"
+                android:scaleType="centerCrop"/>
+
+            <CheckBox
+                android:id="@+id/check_batatas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Batatas Fritas - 3.00€"
+                android:textSize="16sp"
+                android:layout_marginStart="12dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/img_bebida"
+                android:scaleType="centerCrop"/>
+
+            <CheckBox
+                android:id="@+id/check_bebida"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Imperial/Bebida - 2.00€"
+                android:textSize="16sp"
+                android:layout_marginStart="12dp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/button_seguinte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confirmar Pedido"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#D35400"/>
+
+    </LinearLayout>
+</ScrollView>
